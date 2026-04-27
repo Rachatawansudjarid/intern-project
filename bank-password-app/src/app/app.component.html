@@ -1,0 +1,24 @@
+<div class="app-container">
+  <header class="app-header">
+    <h1>Bank Password Management</h1>
+  </header>
+
+  <main class="app-main">
+    <div class="content-wrapper">
+      <section class="form-section">
+        <h2>Add Bank Password</h2>
+        <app-bank-password-form (formSubmitted)="onFormSubmitted($event)"></app-bank-password-form>
+      </section>
+
+      <section class="table-section">
+        <h2>Bank Passwords List</h2>
+        <app-bank-password-table [refreshTrigger]="refreshTableTrigger"></app-bank-password-table>
+      </section>
+    </div>
+  </main>
+</div>
+
+<router-outlet />
+
+
+<router-outlet />
